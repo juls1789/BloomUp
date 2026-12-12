@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BloomUp — Login and Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>BloomUp</h2>
+        <nav>
+            <a href="home.html">Home</a>
+        </nav>
+    </header>
+
+    <section class="auth-grid" aria-label="Account Access">
+
+        <!-- REGISTER -->
+        <div class="auth-card">
+
+            <h2>Register</h2>
+
+            <label for="rname">Username:</label>
+            <input type="text" id="rname"
+                   placeholder="Choose a username">
+
+           <br> <label for="rpass">Password:</label>
+            <input type="password" id="rpass"
+                   placeholder="Create a password">
+
+            <button type="button" id="btnpass"
+                    onclick="showPassword()">
+                Show Password
+            </button> <br>
+
+            <button type="button" onclick="register()">
+                Register
+            </button>
+
+        </div>
+
+        <!-- LOGIN -->
+        <div class="auth-card">
+
+            <h2>Login</h2>
+
+            <label for="lname">Username:</label>
+            <input type="text" id="lname"
+                   placeholder="Enter your username">
+
+         <br>   <label for="lpass">Password:</label>
+            <input type="password" id="lpass"
+                   placeholder="Enter your password">
+
+            <button type="button" onclick="login()">
+                Login
+            </button>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>Made with love for every student.</p>
+        <p>© 2026 BloomUp</p>
+    </footer>
+
+    <script src="index.js"></script>
+
+</body>
+</html>

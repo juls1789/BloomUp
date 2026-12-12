@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BloomUp — Grow at Your Own Pace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>BloomUp</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#goals">My Goals</a>
+            <a href="#confidence">Confidence</a>
+            <a href="#tips">Study Tips</a>
+            <a href="index.html">Login / Register</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div>
+            <h1>Grow at Your Own Pace.</h1>
+            <h2>Believe in Yourself!</h2>
+            <p>
+                A positive space to build confidence,
+                create good habits, and celebrate
+                every small achievement.
+            </p>
+            <a href="#goals" class="btn">Start Growing →</a>
+        </div>
+        <div class="flower">BloomUp</div>
+    </section>
+
+    <section class="affirmation">
+        <h2>Daily Motivation</h2>
+        <p id="quote">
+            I am capable of learning and becoming
+            better every day.
+        </p>
+        <button type="button" onclick="newQuote()">
+            New Motivation
+        </button>
+    </section>
+
+    <section id="goals">
+        <h2>My Little Goals</h2>
+        <p>Every goal starts with one small action.</p>
+
+        <div class="goal-box">
+            <div class="goal-controls">
+                <input type="text" id="goalInput"
+                       placeholder="Enter your goal...">
+                <button type="button" onclick="addGoal()">
+                    Add Goal +
+                </button>
+            </div>
+
+            <ul id="goalList"></ul>
+
+            <h3>My Progress</h3>
+            <p id="progress">0% Completed</p>
+
+            <div class="progress-container">
+                <div id="progressBar"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="confidence">
+        <h2>Confidence Corner</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <div>
+                    <h3>Confidence Challenge</h3>
+                    <p id="challenge">
+                        Say one kind thing about yourself.
+                    </p>
+                </div>
+
+                <div>
+                    <button type="button" onclick="newChallenge()">
+                        New Challenge
+                    </button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>Mood Check-in</h3>
+                    <p>How are you feeling today?</p>
+                </div>
+
+                <div class="mood-buttons">
+                    <button onclick="checkMood('Happy')">Happy</button>
+                    <button onclick="checkMood('Okay')">Okay</button>
+                    <button onclick="checkMood('Tired')">Tired</button>
+                    <button onclick="checkMood('Sad')">Sad</button>
+                </div>
+
+                <p id="moodResult">Choose your mood.</p>
+            </div>
+
+            <div class="card" id="tips">
+                <div>
+                    <h3>Study Tips</h3>
+                    <p>
+                        Study for 25 minutes and take
+                        a 5-minute break. Stay focused
+                        and avoid distractions.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="closing">
+        <h1>You is kind.</h1>
+        <h2>You is smart.</h2>
+        <h4>Your is important.</h4>
+    </section>
+
+    <footer>
+        <p>Made with love for every student.</p>
+        <p>© 2026 BloomUp</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

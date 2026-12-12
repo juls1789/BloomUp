@@ -1,0 +1,243 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: lightyellow;
+    color: rgb(167, 88, 167);
+}
+
+/* Header */
+header {
+    background: #f8dce8;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #b45f83;
+}
+
+nav a {
+    color: #604b60;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #c56f96;
+}
+
+/* Hero section */
+.hero {
+    background: #fff0f5;
+    min-height: 400px;
+    padding: 70px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #59455b;
+}
+
+.hero h2 {
+    color: #c16d94;
+    margin: 10px 0;
+}
+
+.hero p {
+    max-width: 450px;
+    line-height: 1.7;
+    margin: 20px 0;
+}
+
+.flower {
+    font-size: 150px;
+}
+
+/* Buttons */
+.btn, button {
+    background: #c77c9d;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn:hover, button:hover {
+    background: #a85e80;
+}
+
+/* Sections */
+section {
+    padding: 55px 10%;
+    text-align: center;
+}
+
+.affirmation {
+    background: #eee6fa;
+    margin: 40px 8%;
+    border-radius: 20px;
+}
+
+.affirmation h2,
+#goals h2,
+#confidence h2,
+.closing h2 {
+    color: #a96385;
+    margin-bottom: 15px;
+}
+
+.affirmation p {
+    font-size: 18px;
+    margin: 20px;
+}
+
+/* Goals */
+.goal-box {
+    background: white;
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px #eadce5;
+}
+
+input {
+    padding: 12px;
+    width: 65%;
+    border: 1px solid #d9c5d3;
+    border-radius: 10px;
+}
+
+ul {
+    list-style: none;
+    margin: 20px 0;
+    text-align: left;
+}
+
+li {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+li label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+li input {
+    width: auto;
+}
+
+li.done span {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Progress bar */
+.progress-container {
+    background: #eee;
+    height: 15px;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+
+#progressBar {
+    background: #c77c9d;
+    height: 15px;
+    width: 0%;
+    border-radius: 20px;
+}
+
+/* Cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card {
+    background: #f9e5ed;
+    padding: 25px;
+    border-radius: 18px;
+    min-height: 200px;
+}
+
+.card:nth-child(2) {
+    background: #eee7fa;
+}
+
+.card:nth-child(3) {
+    background: #e4f2e8;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.6;
+    margin: 12px 0;
+}
+
+/* Closing section and footer */
+.closing {
+    background: #f8e4ec;
+    margin-top: 40px;
+}
+
+.closing h3 {
+    margin: 12px;
+}
+
+footer {
+    background: #f2dce7;
+    color: #72566a;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile design */
+@media (max-width: 700px) {
+    header, .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
